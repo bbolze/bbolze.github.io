@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balthazar Bolze · Robotics</title>
+<meta name="description" content="Balthazar Bolze, MSc Mechanical Engineering (Robotics) at EPFL. Machine learning and control for robotics.">
+<style>
+  :root { --bg:#fafaf8; --text:#1c1c1c; --muted:#5f5f5f; --line:#e3e1dc; --accent:#b5361f; --card:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151515; --text:#ececec; --muted:#a3a3a3; --line:#2c2c2c; --accent:#ec7a5f; --card:#1d1d1d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.6 -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:64px 24px 80px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  h1 { font-size:2.2rem; line-height:1.15; margin:0 0 8px; letter-spacing:-0.02em; }
+  h2 { font-size:0.8rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted);
+       margin:52px 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:0 0 4px; }
+  p { margin:0 0 12px; }
+  .sub { color:var(--muted); margin:0 0 18px; }
+  .links { display:flex; flex-wrap:wrap; gap:18px; font-weight:500; }
+  .card { background:var(--card); border:1px solid var(--line); border-left:3px solid var(--accent);
+          border-radius:0 8px 8px 0; padding:16px 20px; margin-bottom:14px; }
+  .award { color:var(--accent); font-weight:600; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.06em; }
+  ul { margin:0; padding-left:20px; }
+  li { margin-bottom:6px; }
+  .meta { color:var(--muted); }
+  .skills { display:grid; grid-template-columns:150px 1fr; gap:6px 16px; margin:0; }
+  .skills dt { font-weight:600; }
+  .skills dd { margin:0; color:var(--muted); }
+  @media (max-width:560px) { .skills { grid-template-columns:1fr; } .skills dd { margin-bottom:8px; } }
+  footer { margin-top:56px; color:var(--muted); font-size:0.85rem; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Balthazar Bolze</h1>
+  <p class="sub">MSc Mechanical Engineering (Robotics) @ EPFL | Data Science Minor | Robotics &amp; Physical AI</p>
+  <div class="links">
+    <a href="mailto:balthazar.bolze@epfl.ch">Email</a>
+    <a href="https://www.linkedin.com/in/balthazar-bolze-33967b296/">LinkedIn</a>
+    <a href="https://github.com/bbolze">GitHub</a>
+    <a href="cv.pdf">CV</a>
+  </div>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>I come from mechanical engineering, but robotics is what really excites me, and I'm fully dedicated to it. I like building real hardware and making it work.</p>
+  <p>I'm really motivated and eager to keep learning as much as I can, across the full stack: robotics, AI and hardware.</p>
+</section>
+
+<section>
+  <h2>Highlights</h2>
+
+  <div class="card">
+    <div class="award">1st place overall</div>
+    <h3>Leukerbad Robotics Hackathon 2026</h3>
+    <p class="meta">A mobile manipulator (postman robot) with a 7-DoF arm for letter manipulation, built in a weekend.</p>
+    <p>I worked on the imitation learning and the system integration, and designed the letter-distribution module.</p>
+  </div>
+
+  <div class="card">
+    <div class="award">Co-President &amp; CTO</div>
+    <h3>Æther Swiss Kite</h3>
+    <p class="meta">EPFL association · Autonomous, plug-and-play kite propulsion system for ships.</p>
+    <ul>
+      <li>Team grew from 35 to 60+ students.</li>
+      <li>Oversaw the mechanical, electronics and control teams, up to remote-controlled tests with data logging on Lake Geneva.</li>
+      <li>Hands-on prototyping and machining.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Current projects</h2>
+  <ul>
+    <li>Quadruped locomotion: training policies with deep RL, Unitree Go2 in MuJoCo</li>
+    <li>Mobile robot navigation on a wheeled robot</li>
+    <li>ML project: aircraft detection and classification from acoustic signals</li>
+    <li>Control and MPC project</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Robotics</dt><dd>Locomotion (CPG, deep RL), navigation, mobile manipulation, imitation learning, system integration</dd>
+    <dt>Control</dt><dd>PID, MPC, dynamic system modeling, motor control</dd>
+    <dt>Machine learning</dt><dd>Classification, cross-validation, Gaussian processes, Bayesian optimization</dd>
+    <dt>Programming</dt><dd>Python (NumPy, PyTorch), MATLAB, C/C++ (Arduino), Git</dd>
+    <dt>Simulation</dt><dd>MuJoCo, MATLAB/Simulink, ANSYS Fluent</dd>
+    <dt>Hardware</dt><dd>Prototyping, machining (turning, milling), 3D printing, CAD (3DEXPERIENCE/CATIA, SolidWorks, Fusion 360)</dd>
+    <dt>Languages</dt><dd>French (native), English (C1), Spanish (B1), German (B1)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Other projects</h2>
+  <ul>
+    <li><strong>Kite-assisted boat simulator</strong>: modular MATLAB simulator of a boat pulled by a kite, with PID route following</li>
+    <li><strong>Bayesian optimization from scratch</strong>: Gaussian process and Expected Improvement to optimize a noisy black box</li>
+    <li><strong>Flying wheel optimization</strong>: simulation, Bayesian optimization and 3D-printed rotors tested on a launch rig</li>
+    <li><strong>Heart disease prediction</strong>: ML classification on a large, imbalanced dataset · <a href="https://github.com/bbolze/ml_project1_jab">code</a></li>
+    <li><strong>UNO game recognition</strong>: computer vision with a YOLOv8 detector</li>
+    <li><strong>Ground effect on an airfoil</strong>: CFD study in ANSYS Fluent</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <ul>
+    <li>Teaching Assistant, Electronics Laboratories, EPFL</li>
+    <li>Super-Mentor and Mentor, First-Year Mentoring Program, EPFL</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li>MSc Mechanical Engineering, EPFL · 2025 – present · Robotics specialization, Data Science minor</li>
+    <li>BSc Mechanical Engineering, EPFL · 2022 – 2025 · Exchange year at UPC, Spain</li>
+  </ul>
+</section>
+
+<footer>Lausanne, Switzerland · Updated November 2026</footer>
+
+</main>
+</body>
+</html>
